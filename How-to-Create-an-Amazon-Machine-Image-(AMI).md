@@ -114,3 +114,5 @@ Set your different link in `/usr/bin/`.
 
 ***blender-last-gooseberry***
 `sudo ln -s /usr/local/gooseberry-blender-2.73-1a0e633-linux-glibc211-x86_64/blender /usr/bin/blender-last-gooseberry`
+
+_Thanks to futurehack on the BrendaPro forum for most of this information. See the [original post](http://brendapro.com/forum/viewtopic.php?f=7&t=37)._
